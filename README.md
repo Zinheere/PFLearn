@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+PFLearn
 
-## Getting Started
+PFLearn is a free, self-paced learning resource for pilots flying on Project Flight / PFATC. It introduces the basics of communicating with air traffic control (ATC), following clearances, and completing a flight from stand to stand.
 
-First, run the development server:
+The site is designed as a straightforward learning centre: browse the lessons, work through them in order, and use the example radio calls to build confidence before flying online.
 
-```bash
+Course Contents
+
+The course currently contains seven modules:
+
+1. Before You Talk: Flight plans, callsigns, radio numbers, the phonetic alphabet, and ATIS.
+2. Getting Off the Stand: Clearance, pushback, engine start, and taxi.
+3. Takeoff: Checking in with Tower, lining up, takeoff clearance, and handoff.
+4. Climb and Enroute: Checking in with Control, following headings and altitude instructions, and changing frequencies.
+5. Arrival: Arrival checks, descent, vectors, and approach.
+6. Landing and Parking: Tower contact, landing clearance, vacating the runway, and taxiing to the stand.
+7. Your First Full Flight: A complete example flight that brings the earlier lessons together.
+
+Important: PFLearn is an educational resource for use in a flight simulator/network environment. It is not real-world pilot training or a substitute for official aviation procedures, charts, controller instructions, or applicable regulations. Examples in the lessons are illustrative. Always follow the current instructions and information provided in your session.
+
+Tech Stack
+
+* Next.js (App Router)
+* React and TypeScript
+* Tailwind CSS
+* React Markdown with remark-gfm
+* gray-matter for Markdown frontmatter
+
+Course modules are stored as Markdown files in content/modules/. Each file uses frontmatter for its title, description, category, and display order. The module loader in lib/modules.ts reads those files and the App Router generates a page for each module.
+
+Run Locally
+
+Requirements
+
+* Node.js (LTS recommended)
+* npm
+
+Installation
+
+Clone the repository and install its dependencies:
+
+git clone https://github.com/Zinheere/PFLearn.git
+cd PFLearn
+npm install
+
+Start the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Command	Description
+npm run dev	Start the local development server
+npm run build	Create a production build
+npm run start	Start the production server
+npm run lint	Run ESLint
 
-## Learn More
+Adding or Editing Lessons
 
-To learn more about Next.js, take a look at the following resources:
+1. Create or edit a .md file inside content/modules/.
+2. Add frontmatter at the top of the file:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
+title: Your module title
+description: A short summary of the lesson
+category: Course category
+order: 8
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. Write the lesson below the frontmatter using Markdown. GitHub-flavoured Markdown features, including tables and task lists, are supported.
+4. Save the file. The module list and its page are generated from the Markdown content.
 
-## Deploy on Vercel
+Use a unique filename for each module. The filename without .md becomes its URL slug. The order value controls where it appears in the course.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+PFLearn can be deployed on Vercel:
+
+1. Import this GitHub repository into Vercel.
+2. Keep the default Next.js build settings.
+3. Deploy.
+
+Vercel will build the project using the repository’s Next.js configuration. For other hosting providers, use npm run build followed by npm run start in an environment that supports Next.js.
+
+Contributing
+
+Suggestions, corrections, and improvements to the learning material are welcome. When updating aviation-related examples, keep them clearly identified as simulator examples and avoid presenting them as real-world operational guidance.
