@@ -15,7 +15,7 @@ export default function Home() {
         }}
       >
         <div className="absolute inset-0 bg-background/75" />
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-24 ml-4">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-24 ml-3">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">
             Don't get on unprepared
           </p>
@@ -36,7 +36,7 @@ export default function Home() {
       {/* Modules */}
       <section
         id="modules"
-        className="mx-auto max-w-7xl px-6 py-5"
+        className="mx-auto max-w-7xl px-6 pt-12 pb-5"
       >
         <div className="mb-10">
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">
