@@ -1,14 +1,33 @@
+import Image from "next/image";
+import Link from "next/link";
 export default function Navbar() {
   return (
-    <header className="h-16 border-b border-white/10 px-8 flex items-center justify-between">
-      <a href="/" className="font-bold text-lg tracking-tight">
-        AVIATION<span className="text-sky-400">ACADEMY</span>
-      </a>
-      <nav className="flex gap-6 text-sm text-slate-400">
-        <a href="/" className="hover:text-white">Home</a>
-        <a href="#modules" className="hover:text-white">Modules</a>
-        <a href="#about" className="hover:text-white">About</a>
-      </nav>
+    <header className="h-16 border-b border-border bg-background/90 backdrop-blur-md">
+      <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-6">
+        <Link href="/" className="flex items-center gap-3">
+          <Image
+            src="/favicon.svg"
+            alt="PF Learn logo"
+            width={32}
+            height={32}
+            priority
+          />
+          <span className="text-sm font-bold tracking-wider text-foreground">
+            PF<span className="text-primary">LEARN</span>
+          </span>
+        </Link>
+        <nav className="flex items-center gap-7 text-sm text-muted">
+          <Link href="/" className="transition hover:text-foreground">
+            Home
+          </Link>
+          <Link href="/#modules" className="transition hover:text-foreground">
+            Modules
+          </Link>
+          <Link href="/#about" className="transition hover:text-foreground">
+            About
+          </Link>
+        </nav>
+      </div>
     </header>
   );
 }
