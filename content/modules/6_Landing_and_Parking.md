@@ -1,7 +1,7 @@
 ---
 title: 6. Landing and Parking
-description: Introduction to ATC communication
-category: Learning
+description: Touch down and end your flight
+category: Finishing off
 order: 6
 ---
 

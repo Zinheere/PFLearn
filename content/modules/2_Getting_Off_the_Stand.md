@@ -1,7 +1,7 @@
 ---
 title: 2. Getting Off the Stand
-description: Introduction to ATC communication
-category: Learning
+description: Get your clearance and push back
+category: IFR Basics
 order: 2
 ---
 

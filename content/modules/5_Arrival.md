@@ -1,7 +1,7 @@
 ---
 title: 5. Arrival
-description: Introduction to ATC communication
-category: Learning
+description: Contacting arrival ATC and approach
+category: Coming in
 order: 5
 ---
 

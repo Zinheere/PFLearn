@@ -1,7 +1,7 @@
 ---
 title: 1. Before You Talk
 description: Introduction to ATC communication
-category: Start
+category: Starting off
 order: 1
 ---
 

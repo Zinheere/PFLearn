@@ -1,7 +1,7 @@
 ---
 title: 3. Takeoff
-description: Introduction to ATC communication
-category: Learning
+description: Get cleared for takeoff
+category: Liftoff
 order: 3
 ---
 

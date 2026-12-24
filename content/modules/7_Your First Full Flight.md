@@ -1,7 +1,7 @@
 ---
 title: 7. Your First Full Flight
-description: Introduction to ATC communication
-category: Learning
+description: Full ATC example to consolidate knowledge
+category: Tying it together
 order: 7
 ---
 
