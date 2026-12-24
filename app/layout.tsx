@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "PFLearn",
   description: "Structured aviation learning and educational resources.",
   icons: {
-    icon: "favicon.svg",
+    icon: "icon.svg",
   },
 };
 export default function RootLayout({
