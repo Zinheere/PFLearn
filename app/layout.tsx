@@ -1,17 +1,24 @@
 import { Quicksand } from "next/font/google";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
+
 const quicksand = Quicksand({
   variable: "--font-quicksand",
   subsets: ["latin"],
 });
+
 export const metadata: Metadata = {
   title: "PFLearn",
-  description: "Structured aviation learning and educational resources.",
+  description: "Learn PFATC and fly like a pro",
   icons: {
     icon: "icon.svg",
   },
 };
+
+export const viewport: Viewport = {
+  themeColor: "#7dbae1"
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
