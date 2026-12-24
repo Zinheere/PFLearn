@@ -17,7 +17,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-background/60" />
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-24 pl-[clamp(3rem, 8vw, 12rem)]">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">
-            Don't get on unprepared
+            Don't be unprepared
           </p>
           <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-tight tracking-tight md:text-6xl">
             Fly like a pro & communicate with confidence
