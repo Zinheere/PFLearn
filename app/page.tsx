@@ -23,7 +23,7 @@ export default function Home() {
             Fly like a pro & communicate with confidence
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
-            Complete with speed and fast track your way to liftoff on PFATC
+            Newest and easiest way to learn PFATC and get to flying fast.
           </p>
           <a
             href="#modules"

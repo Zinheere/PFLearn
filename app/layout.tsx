@@ -9,7 +9,7 @@ const quicksand = Quicksand({
 
 export const metadata: Metadata = {
   title: "PFLearn",
-  description: "Learn PFATC and fly like a pro, become a better pilot and be prepared to take to the skies in PFATC",
+  description: "Learn PFATC and fly like a pro, PFATC tutorial and training for pilots.",
   icons: {
     icon: "icon.svg",
   },
