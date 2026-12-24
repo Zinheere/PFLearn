@@ -1,3 +1,10 @@
+---
+title: 7. Your First Full Flight
+description: Introduction to ATC communication
+category: Learning
+order: 7
+---
+
 # Module 7: Your First Full Flight
 
 You’ve learned every stage. Now put them together and fly **Speedbird 4286** from Gatwick to Punta Cana.

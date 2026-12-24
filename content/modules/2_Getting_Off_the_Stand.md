@@ -1,3 +1,10 @@
+---
+title: 2. Getting Off the Stand
+description: Introduction to ATC communication
+category: Learning
+order: 2
+---
+
 # Module 2: Getting Off the Stand
 
 Your flight plan is filed and your radio works. Now it’s time to get **Speedbird 4286** moving, all the way to Punta Cana.

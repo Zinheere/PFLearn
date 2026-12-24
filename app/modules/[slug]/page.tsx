@@ -21,7 +21,7 @@ export default async function ModulePage({
   return (
     <main className="min-h-screen bg-background text-foreground">
       <Navbar />
-      <article className="mx-auto max-w-4xl px-6 py-16">
+      <article className="mx-auto max-w-4xl px-6 py-8">
         <p className="text-xs font-semibold uppercase tracking-widest text-primary">
           {module.category}
         </p>

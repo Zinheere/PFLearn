@@ -1,21 +1,25 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+
 :root {
+  /* Fonts */
+  --font-quicksand: "Quicksand", sans-serif;
   /* Backgrounds */
-  --background: #080e19;
+  --background: #1d293d;
   --surface: #101a2a;
   --surface-hover: #172438;
   /* Text */
   --foreground: #f1f5f9;
   --muted: #94a3b8;
   /* Accent */
-  --primary: #38bdf8;
+  --primary: #7dbae1;
   --primary-hover: #7dd3fc;
   /* Borders */
   --border: rgba(255, 255, 255, 0.1);
   /* Layout */
   --navbar-height: 64px;
 }
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -26,7 +30,9 @@
   --color-primary-hover: var(--primary-hover);
   --color-border: var(--border);
 }
+
 body {
+  font-family: var(--font-quicksand);
   background: var(--background);
   color: var(--foreground);
 }

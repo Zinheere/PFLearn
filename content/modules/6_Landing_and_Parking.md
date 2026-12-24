@@ -1,3 +1,10 @@
+---
+title: 6. Landing and Parking
+description: Introduction to ATC communication
+category: Learning
+order: 6
+---
+
 # Module 6: Landing and Parking
 
 **Speedbird 4286** is cleared for the approach at Punta Cana. Time to get it on the ground and parked.
@@ -8,7 +15,7 @@ There are four stages: **call Tower, land, vacate, then taxi.**
 
 ## Stage 1: Call Tower
 
-Once you’re lined up on the ILS, you’re **established**. Tell Tower.
+Once you’re lined up on the ILS, you’re **established**, call Tower.
 
 **You:**
 

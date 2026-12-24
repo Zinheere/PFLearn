@@ -1,3 +1,10 @@
+---
+title: 3. Takeoff
+description: Introduction to ATC communication
+category: Learning
+order: 3
+---
+
 # Module 3: Takeoff
 
 **Speedbird 4286** has taxied out and Ground has sent you to Tower. Next stop, the sky.

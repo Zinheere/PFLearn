@@ -1,3 +1,10 @@
+---
+title: 1. Before You Talk
+description: Introduction to ATC communication
+category: Learning
+order: 1
+---
+
 # Module 1: Before You Talk
 
 Every flight starts on the ground, with a few words on the radio. Get these basics right and the rest of the course gets much easier.

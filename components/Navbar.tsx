@@ -13,7 +13,7 @@ export default function Navbar() {
             priority
           />
           <span className="text-sm font-bold tracking-wider text-foreground">
-            PF<span className="text-primary">LEARN</span>
+            PF<span className="text-primary">Learn</span>
           </span>
         </Link>
         <nav className="flex items-center gap-7 text-sm text-muted">
