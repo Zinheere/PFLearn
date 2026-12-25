@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import { getModule, getModules } from "@/lib/modules";
 import { notFound } from "next/navigation";
@@ -18,6 +19,9 @@ export default async function ModulePage({
   if (!module) {
     notFound();
   }
+  const modules = getModules();
+  const next = modules[modules.findIndex((m) => m.slug === slug) + 1];
+  const prev = modules[modules.findIndex((m) => m.slug === slug) - 1];
   return (
     <main className="min-h-screen bg-background text-foreground">
       <Navbar />
@@ -36,6 +40,22 @@ export default async function ModulePage({
             {module.content}
           </ReactMarkdown>
         </div>
+        {prev && (
+          <Link
+            href={`/modules/${prev.slug}`}
+            className="mt-12 inline-block rounded-lg border border-primary px-5 py-3 font-semibold text-primary hover:bg-primary/10 mr-3"
+          >
+            ← Previous: Module {prev.order}
+          </Link>
+        )}
+        {next && (
+          <Link
+            href={`/modules/${next.slug}`}
+            className="mt-12 inline-block rounded-lg border border-primary px-5 py-3 font-semibold text-primary hover:bg-primary/10"
+          >
+            Next: Module {next.order} →
+          </Link>
+        )}
       </article>
     </main>
   );
