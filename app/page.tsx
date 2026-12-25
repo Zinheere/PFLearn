@@ -46,7 +46,7 @@ export default function Home() {
             Pilot modules
           </h2>
           <p className="mt-3 text-muted">
-            Easy to follow modules to get you in the air. Length: 1 hour
+            Easy to follow modules, updated 25/12/26. Length: ~15 minutes
           </p>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
