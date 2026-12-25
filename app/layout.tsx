@@ -8,16 +8,13 @@ const quicksand = Quicksand({
 });
 
 export const metadata: Metadata = {
-  title: "PFLearn",
+  title: "PFLearn | PFATC Tutorial for Pilots",
   description: "Learn PFATC and fly like a pro, PFATC tutorial and training for pilots.",
-  icons: {
-    icon: "icon.svg",
-  },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#7dbae1"
-}
+  themeColor: "#7dbae1",
+};
 
 export default function RootLayout({
   children,
