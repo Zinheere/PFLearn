@@ -98,8 +98,8 @@ For example, to lose 10,000 feet, start down about 30 nautical miles before you 
 
 ## Quick check
 
-- I know when to use a SID and a STAR
-- My chart matches my clearance
-- I can spot altitude and speed limits
+- I know how to use a SID and a STAR
+- I can read and fly charts
+- I can follow altitude and speed limits
 - I know ATC instructions can change the route
 - I plan my descent early
