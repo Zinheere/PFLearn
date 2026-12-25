@@ -4,6 +4,7 @@ import PilotModuleCard from "@/components/PilotModuleCard";
 import ControllerModuleCard from "@/components/ControllerModuleCard";
 import { getPilotModules } from "@/lib/pilotModules";
 import { getControllerModules } from "@/lib/controllerModules";
+
 export default function Home() {
   const pilotModules = getPilotModules();
   const controllerModules = getControllerModules();
@@ -62,7 +63,7 @@ export default function Home() {
         </div>
       </section>
       {/* Controller Modules */}
-      {/* <section
+      <section
         id=""
         className="mx-auto max-w-7xl px-6 pt-12 pb-5"
       >
@@ -74,7 +75,7 @@ export default function Home() {
             Controller modules
           </h2>
           <p className="mt-3 text-muted">
-            Consise yet comprehensive modules, updated 26/12/26. Length: ~20 minutes
+            Consise and comprehensive modules, updated 26/12/26. Length: ~20 minutes
           </p>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -85,10 +86,7 @@ export default function Home() {
             />
           ))}
         </div>
-      </section> */}
-      <p className="mt-3 text-foreground text-center text-sm py-5">
-        Controller modules for every position, coming soon!
-      </p>
+      </section>
       {/* Footer */}
       <footer
         id="about"

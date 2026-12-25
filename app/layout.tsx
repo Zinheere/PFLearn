@@ -9,8 +9,8 @@ const quicksand = Quicksand({
 });
 
 export const metadata: Metadata = {
-  title: "PFLearn | PFATC Tutorial for Pilots",
-  description: "Learn PFATC and fly like a pro, PFATC tutorial and training for pilots.",
+  title: "PFLearn | PFATC Tutorial for Pilots & ATC Controllers",
+  description: "Learn PFATC and fly like a pro, most up-to-date comprehensive PFATC tutorial for pilots and ATC controllers.",
 };
 
 export const viewport: Viewport = {

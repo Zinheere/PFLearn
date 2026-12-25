@@ -57,6 +57,13 @@ export default async function ModulePage({
           </Link>
         )}
       </article>
+      {/* Footer */}
+      <footer
+        id="about"
+        className="border-t border-border px-6 py-8 text-center text-sm text-muted"
+      >
+        PFLearn · <Link href="https://discord.gg/yugydAAVgZ" className="underline transition hover:text-foreground">Dev Discord</Link> · Not affilliated with PFATC · Made with ❤️ by <Link href="https://zinheere.com" className="underline transition hover:text-foreground">Zinheere</Link>
+      </footer>
     </main>
   );
 }
