@@ -4,6 +4,8 @@ import { getPilotModule, getPilotModules } from "@/lib/pilotModules";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import ZoomImage from "@/components/ZoomImage";
+
 export function generateStaticParams() {
   return getPilotModules().map((module) => ({
     slug: module.slug,
@@ -36,7 +38,12 @@ export default async function ModulePage({
           {module.description}
         </p>
         <div className="prose prose-invert prose-slate mt-12 max-w-none prose-headings:font-semibold prose-a:text-primary prose-strong:text-foreground">
-          <ReactMarkdown remarkPlugins={[remarkGfm]}>
+          <ReactMarkdown 
+            remarkPlugins={[remarkGfm]}
+            components={{
+              img: ({ src, alt }) => <ZoomImage src={String(src)} alt={alt ?? ""} />
+            }}              
+          >
             {module.content}
           </ReactMarkdown>
         </div>

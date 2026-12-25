@@ -10,6 +10,7 @@ order: 1
 Every flight starts on the ground, with a few words on the radio. Get these basics right and the rest of the course gets much easier.
 
 For the examples, you’re flying as **Speedbird 4286**.
+![British Airways A320](/about.png)
 
 ## Step 1: File your flight plan
 
