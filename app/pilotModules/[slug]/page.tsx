@@ -1,11 +1,11 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
-import { getModule, getModules } from "@/lib/modules";
+import { getPilotModule, getPilotModules } from "@/lib/pilotModules";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 export function generateStaticParams() {
-  return getModules().map((module) => ({
+  return getPilotModules().map((module) => ({
     slug: module.slug,
   }));
 }
@@ -15,11 +15,11 @@ export default async function ModulePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const module = getModule(slug);
+  const module = getPilotModule(slug);
   if (!module) {
     notFound();
   }
-  const modules = getModules();
+  const modules = getPilotModules();
   const next = modules[modules.findIndex((m) => m.slug === slug) + 1];
   const prev = modules[modules.findIndex((m) => m.slug === slug) - 1];
   return (
@@ -42,7 +42,7 @@ export default async function ModulePage({
         </div>
         {prev && (
           <Link
-            href={`/modules/${prev.slug}`}
+            href={`/pilotModules/${prev.slug}`}
             className="mt-12 inline-block rounded-lg border border-primary px-5 py-3 font-semibold text-primary hover:bg-primary/10 mr-3"
           >
             ← Previous: Module {prev.order}
@@ -50,7 +50,7 @@ export default async function ModulePage({
         )}
         {next && (
           <Link
-            href={`/modules/${next.slug}`}
+            href={`/pilotModules/${next.slug}`}
             className="mt-12 inline-block rounded-lg border border-primary px-5 py-3 font-semibold text-primary hover:bg-primary/10"
           >
             Next: Module {next.order} →

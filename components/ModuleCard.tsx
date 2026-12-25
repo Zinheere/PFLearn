@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Module } from "@/lib/modules";
+import type { Module } from "@/lib/pilotModules";
 export default function ModuleCard({
   module,
 }: {
@@ -7,7 +7,7 @@ export default function ModuleCard({
 }) {
   return (
     <Link
-      href={`/modules/${module.slug}`}
+      href={`/pilotModules/${module.slug}`}
       className="group rounded-xl border border-border bg-surface p-6 transition duration-200 hover:-translate-y-1 hover:border-primary/50 hover:bg-surface-hover"
     >
       <p className="text-xs font-semibold uppercase tracking-widest text-primary">

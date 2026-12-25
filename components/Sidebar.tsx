@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Module } from "@/lib/modules";
+import type { Module } from "@/lib/pilotModules";
 export default function Sidebar({
   modules,
 }: {
@@ -14,7 +14,7 @@ export default function Sidebar({
         {modules.map((module) => (
           <Link
             key={module.slug}
-            href={`/modules/${module.slug}`}
+            href={`/pilotModules/${module.slug}`}
             className="block rounded-lg px-3 py-2 text-sm text-muted transition hover:bg-surface-hover hover:text-foreground"
           >
             {module.title}

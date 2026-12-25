@@ -13,7 +13,7 @@ export type Module = {
   order: number;
   content: string;
 };
-export function getModules(): Module[] {
+export function getPilotModules(): Module[] {
   const files = fs.readdirSync(contentDirectory);
   return files
     .filter((file) => file.endsWith(".md"))
@@ -33,6 +33,6 @@ export function getModules(): Module[] {
     })
     .sort((a, b) => a.order - b.order);
 }
-export function getModule(slug: string) {
-  return getModules().find((module) => module.slug === slug);
+export function getPilotModule(slug: string) {
+  return getPilotModules().find((module) => module.slug === slug);
 }

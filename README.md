@@ -47,7 +47,7 @@ The course currently contains seven modules:
 
 Course modules are stored as Markdown files in `content/pilotModules/`. Each
 file uses frontmatter for its title, description, category, and display
-order. The module loader in `lib/modules.ts` reads those files and the
+order. The module loader in `lib/pilotModules.ts` reads those files and the
 App Router generates a page for each module.
 
 ## Run Locally
