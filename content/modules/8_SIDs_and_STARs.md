@@ -1,5 +1,5 @@
 ---
-title: 7. SIDs and STARs
+title: 8. SIDs and STARs
 description: Instrument arrivals and departures
 category: Extension
 order: 8
