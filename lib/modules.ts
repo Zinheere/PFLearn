@@ -3,7 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 const contentDirectory = path.join(
   process.cwd(),
-  "content/modules"
+  "content/pilotModules"
 );
 export type Module = {
   slug: string;

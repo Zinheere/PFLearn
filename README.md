@@ -45,7 +45,7 @@ The course currently contains seven modules:
 -   [gray-matter](https://github.com/jonschlinkert/gray-matter) for
     Markdown frontmatter
 
-Course modules are stored as Markdown files in `content/modules/`. Each
+Course modules are stored as Markdown files in `content/pilotModules/`. Each
 file uses frontmatter for its title, description, category, and display
 order. The module loader in `lib/modules.ts` reads those files and the
 App Router generates a page for each module.
@@ -86,7 +86,7 @@ Open <http://localhost:3000> in your browser.
 
 ## Adding or Editing Lessons
 
-1.  Create or edit a `.md` file inside `content/modules/`.
+1.  Create or edit a `.md` file inside `content/pilotModules/`.
 
 2.  Add frontmatter at the top of the file:
 
