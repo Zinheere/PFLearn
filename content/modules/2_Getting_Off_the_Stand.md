@@ -38,7 +38,7 @@ This is the longest call in the module, so have something ready to write with.
 
 > Speedbird 4286, cleared to Punta Cana via radar vectors. Expect runway 26L. After departure, maintain runway heading, climb to 3,000 feet. Squawk 6352.
 
-### Break it down and write it
+### Break it down and write it down
 
 | You hear | What it means |
 | --- | --- |
