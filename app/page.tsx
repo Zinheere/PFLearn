@@ -1,9 +1,12 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
-import ModuleCard from "@/components/ModuleCard";
+import PilotModuleCard from "@/components/PilotModuleCard";
+import ControllerModuleCard from "@/components/ControllerModuleCard";
 import { getPilotModules } from "@/lib/pilotModules";
+import { getControllerModules } from "@/lib/controllerModules";
 export default function Home() {
-  const modules = getPilotModules();
+  const pilotModules = getPilotModules();
+  const controllerModules = getControllerModules();
   return (
     <main className="min-h-screen bg-background text-foreground">
       <Navbar />
@@ -33,7 +36,7 @@ export default function Home() {
           </a>
         </div>
       </section>
-      {/* Modules */}
+      {/* Pilot Modules */}
       <section
         id="modules"
         className="mx-auto max-w-7xl px-6 pt-12 pb-5"
@@ -50,14 +53,39 @@ export default function Home() {
           </p>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {modules.map((module) => (
-            <ModuleCard
+          {pilotModules.map((module) => (
+            <PilotModuleCard
               key={module.slug}
               module={module}
             />
           ))}
         </div>
       </section>
+      {/* Controller Modules */}
+      {/* <section
+        id=""
+        className="mx-auto max-w-7xl px-6 pt-12 pb-5"
+      >
+        <div className="mb-10">
+          <p className="text-xs font-semibold uppercase tracking-widest text-primary">
+            Educational resources
+          </p>
+          <h2 className="mt-3 text-3xl font-bold">
+            Controller modules
+          </h2>
+          <p className="mt-3 text-muted">
+            Consise yet comprehensive modules, updated 26/12/26. Length: ~20 minutes
+          </p>
+        </div>
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {controllerModules.map((module) => (
+            <ControllerModuleCard
+              key={module.slug}
+              module={module}
+            />
+          ))}
+        </div>
+      </section> */}
       <p className="mt-3 text-foreground text-center text-sm py-5">
         Controller modules for every position, coming soon!
       </p>

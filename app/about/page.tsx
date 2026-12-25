@@ -1,9 +1,6 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
-import ModuleCard from "@/components/ModuleCard";
-import { getPilotModules } from "@/lib/pilotModules";
 export default function Home() {
-    const modules = getPilotModules();
     return (
         <main className="min-h-screen bg-background text-foreground">
             <Navbar />
