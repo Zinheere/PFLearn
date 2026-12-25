@@ -20,7 +20,7 @@ export default function ModuleCard({
         {module.description}
       </p>
       <div className="mt-6 text-sm font-medium text-primary">
-        Start learning
+        Start Module
         <span className="ml-2 transition group-hover:ml-3">→</span>
       </div>
     </Link>

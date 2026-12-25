@@ -23,7 +23,7 @@ export default function Navbar() {
           <Link href="/#modules" className="transition hover:text-foreground">
             Modules
           </Link>
-          <Link href="/#about" className="transition hover:text-foreground">
+          <Link href="/about" className="transition hover:text-foreground">
             About
           </Link>
         </nav>
