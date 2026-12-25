@@ -74,13 +74,13 @@ Read it back first, then turn.
 
 > Speedbird 4286, monitor UNICOM 122.800
 
-You:
+**You:**
 
 > Monitor UNICOM 122.800, Speedbird 4286
 
-**Monitor** just means join and listen. When you enter another airspace, join the frequency.
+**Monitor** means join and listen. Once in UNICOM, join another frequency when you enter the airspace.
 
-### Check in with enroute
+### Check in with enroute controller (CTR or APP)
 
 **You:**
 
@@ -108,7 +108,7 @@ No controller ahead? Join UNICOM (122.800) and call the next station when you re
 
 - I can make a first call to a new controller
 - I can read back a heading and altitude
-- I know what direct means
+- I know how to use UNICOM
 - I can follow a handoff
 
 **Next up, Module 5:** arrival.
