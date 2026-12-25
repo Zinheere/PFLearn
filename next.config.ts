@@ -8,6 +8,16 @@ const nextConfig: NextConfig = {
         destination: "/pilotModules/:slug",
         permanent: true,
       },
+      {
+        source: "/controllerModules/:slug",
+        destination: "/controller/:slug",
+        permanent: true,
+      },
+      {
+        source: "/pilotModules/:slug",
+        destination: "/pilot/:slug",
+        permanent: true,
+      }
     ];
   },
   turbopack: {

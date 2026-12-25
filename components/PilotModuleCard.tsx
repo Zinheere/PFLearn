@@ -7,7 +7,7 @@ export default function ModuleCard({
 }) {
   return (
     <Link
-      href={`/pilotModules/${module.slug}`}
+      href={`/pilot/${module.slug}`}
       className="group rounded-xl border border-border bg-surface p-6 transition duration-200 hover:-translate-y-1 hover:border-primary/50 hover:bg-surface-hover"
     >
       <p className="text-xs font-semibold uppercase tracking-widest text-primary">
