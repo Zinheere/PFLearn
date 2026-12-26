@@ -34,7 +34,7 @@ When you hear your callsign, that message is for you.
 
 ### Pronunciation Guide
 
-**Numbers** are usually spoken one at a time and you’ll say “decimal” when there’s a decimal point
+**Numbers** are usually spoken one at a time and you’ll say “decimal” when there’s a decimal point.
 
 **132.430 → one three two decimal four three zero**
 
