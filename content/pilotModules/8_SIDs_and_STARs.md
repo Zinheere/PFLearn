@@ -7,7 +7,7 @@ order: 8
 
 # Module 8: SIDs and STARs
 
-This is an extension module. Your main flight used radar vectors, but many flights follow a **flight plan route** instead.
+Currently most flights use radar vectors, but many flights follow a **flight plan route** instead.
 
 They fly published depareture routes called **SIDs**, and/or published arrival routes called **STARs**.
 

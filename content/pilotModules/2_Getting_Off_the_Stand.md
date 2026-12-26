@@ -30,6 +30,16 @@ Clearance is your permission to fly your route. You get it from **Delivery** (or
 
 > Gatwick Delivery, Speedbird 4286, stand 27, Airbus A320, information Delta, requesting clearance to Punta Cana.
 
+You may be ask to standby (wait) or when you are ready to copy:
+
+**ATC:**
+
+> Speedbird 4286, advise when ready to copy
+
+**You:**
+
+> Ready to copy, Speedbird 4286
+
 ### Listen for it
 
 This is the longest call in the module, so have something ready to write with.

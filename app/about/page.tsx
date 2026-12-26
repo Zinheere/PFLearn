@@ -16,7 +16,7 @@ export default function Home() {
                         Thank you for using PFLearn! If you found this you are very lucky and I wish you happy learning.
                     </h1>
                     <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
-                        Handmade website and resources, unaffiliated with PFATC.
+                        Handmade website and resources, unaffiliated with PFATC. Will be updated the day 9.1 drops.
                     </p>
                 </div>
             </section>

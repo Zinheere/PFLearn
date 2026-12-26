@@ -15,9 +15,9 @@ For the examples, you’re flying as **Speedbird 4286**.
 ## Step 1: File your flight plan
 
 This comes before everything else. **Every flight needs a flight plan.**
+[File your flight plan here](https://brief.project-flight.com)
 ![PFBrief Flight Plan](/flightplan.png)
 ![PFBrief Generate Flight Plan](/generate.png)
-[File your flight plan here](https://brief.project-flight.com)
 
 With that sent, you’re ready to get to know the radio.
 
@@ -118,11 +118,11 @@ When ATC gives you an instruction, repeat the key parts. This lets them catch mi
 
 **ATC:**
 
-> Speedbird 4286, cleared Larnaca, BOGN1X departure, squawk 3341.
+> Speedbird 4286, contact Gatwick Ground 121.805.
 
 **You:**
 
-> Cleared to Larnaca, BOGN1X departure, squawk 3341, Speedbird 4286.
+> Contact Gatwick Ground 121.805, Speedbird 4286.
 
 Your callsign goes **last** on a readback.
 
