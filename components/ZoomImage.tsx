@@ -7,7 +7,7 @@ export default function ZoomImage({ src, alt }: { src: string; alt: string }) {
     <>
       <button type="button" onClick={() => setOpen(true)}
         className="block max-w-sm cursor-zoom-in">
-        <img src={src} alt={alt} className="rounded-xl shadow-lg" />
+        <img src={src} alt={alt} className="rounded-xl shadow-lg max-h-128" />
       </button>
       {open && (
         <button type="button" onClick={() => setOpen(false)}

@@ -15,8 +15,9 @@ For the examples, you’re flying as **Speedbird 4286**.
 ## Step 1: File your flight plan
 
 This comes before everything else. **Every flight needs a flight plan.**
-
-[File your flight plan here](https://canary.project-flight.com/flight-plan/create)
+![PFBrief Flight Plan](/flightplan.png)
+![PFBrief Generate Flight Plan](/generate.png)
+[File your flight plan here](https://brief.project-flight.com)
 
 With that sent, you’re ready to get to know the radio.
 
@@ -62,6 +63,8 @@ For example, taxiways **J and M** are said as **Juliett and Mike**.
 ATIS is the airport’s current information. It gives you the picture before you say a word.
 
 **Find newest ATIS for any airport in the #atis channel**
+
+![Example EGKK ATIS](/atis.png)
 
 Grab these four things:
 
@@ -137,6 +140,7 @@ If you miss something, don’t guess.
 ## Step 7: Change frequency
 
 You’ll talk to different controllers as your flight moves along:
+![Diagram of different stations](/stations.png)
 
 **Delivery → Ground → Tower → Center → Approach → Tower → Ground**
 

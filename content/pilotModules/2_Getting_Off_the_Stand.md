@@ -17,7 +17,7 @@ Have these ready:
 
 | Detail | Example flight |
 | --- | --- |
-| Stand | 23 |
+| Stand | 27 |
 | Aircraft | Airbus A320 |
 | ATIS | Information Delta |
 | Destination | Punta Cana |
@@ -28,7 +28,7 @@ Clearance is your permission to fly your route. You get it from **Delivery** (or
 
 ### Ask for it **(pronounce numbers one by one)**
 
-> Gatwick Delivery, Speedbird 4286, stand 23, Airbus A320, information Delta, requesting clearance to Punta Cana.
+> Gatwick Delivery, Speedbird 4286, stand 27, Airbus A320, information Delta, requesting clearance to Punta Cana.
 
 ### Listen for it
 
@@ -67,11 +67,11 @@ The next step is to start the engines and pushback onto the taxiway. Call **Grou
 
 **You:**
 
-> Gatwick Ground, Speedbird 4286, stand 23, requesting push and start.
+> Gatwick Ground, Speedbird 4286, stand 27, requesting push and start.
 
 **ATC:**
 
-> Speedbird 4286, Gatwick Ground, stand 23, push and start approved, face east.
+> Speedbird 4286, Gatwick Ground, stand 27, push and start approved, face east.
 
 **You:**
 
@@ -83,10 +83,10 @@ Use this to work out which way to face:
 
 | Direction | Heading |
 | --- | --- |
-| North | 360 |
-| East | 090 |
-| South | 180 |
-| West | 270 |
+| North ↑ | 360 |
+| East → | 090 |
+| South ↓ | 180 |
+| West ← | 270 |
 
 **Wait for approval before you move.**
 
@@ -107,6 +107,7 @@ Push complete and engines running? Ask to taxi.
 > Taxi holding point M1 via J and M, Speedbird 4286.
 
 Here’s what to do with that:
+![Visualisation of taxi instructions](/taxi.png)
 
 - Follow taxiways **J**, then **M**
 - **Stop at holding point M1**
